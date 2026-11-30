@@ -1,0 +1,19 @@
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes workshop-enter {
+    from { opacity: .62; transform: translate(var(--entry-x, 0), var(--entry-y, 20px)); }
+    to { opacity: 1; transform: none; }
+  }
+  .hero h1, .in-view {
+    animation: workshop-enter .58s cubic-bezier(.18,.7,.2,1) backwards;
+  }
+  .section h2 { --entry-x: -16px; --entry-y: 0; }
+  .rows article { --entry-x: 18px; --entry-y: 5px; }
+  .rows article:nth-child(2).in-view { animation-delay: 65ms; }
+  .rows article:nth-child(3).in-view { animation-delay: 120ms; }
+  #faq details { --entry-y: 8px; }
+  details[open] > p { animation: workshop-enter .24s ease-out; --entry-y: -5px; }
+  .in-view:focus-within { animation: none; }
+}
+@media (max-width: 720px) {
+  .section h2, .rows article { --entry-x: 0; --entry-y: 14px; }
+}
