@@ -1,0 +1,17 @@
+/* Workshop edition: colors taken from the original InnerG Intel seal. */
+:root{--paper:#f7f4ed;--ink:#211f1c;--accent:#953828;--rule:#cfc5b5}
+header,.section,.rows article+article,details+details{border-color:var(--rule)}
+.brand{font-weight:800}.brand::after{content:"";display:inline-block;margin-left:.45em;width:1.15em;height:.22em;background:var(--accent)}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:5%}
+.hero h1{font-weight:700}.hero h1 em{font-style:normal;font-weight:600}
+.hero small,.rows small{color:#594e44}.seal{width:min(100%,370px);height:auto;justify-self:center;mix-blend-mode:multiply;clip-path:circle(49.9%);animation:imprint .7s ease-out both}
+.button{background:var(--accent)}.button:hover{background:#742b21}
+.rows a{color:var(--accent);text-decoration-thickness:1.5px}
+.join{color:#fff9eb;background:#25231f}.join .button{color:#211f1c;background:#f1d6a6}.join .button:hover{background:white}
+.fields input{background:#fffaf2;color:var(--ink)}
+footer{display:flex;align-items:end;justify-content:space-between;gap:20px;padding-block:48px}
+footer strong{font:600 clamp(1.6rem,3vw,3rem)/1.08 Georgia,serif;letter-spacing:-.03em}footer em{color:var(--accent)}
+::selection{background:#efd1ae;color:#211f1c}:focus-visible{outline-color:#ac583a}.join :focus-visible{outline-color:#f6c493}
+@keyframes imprint{from{opacity:.6;transform:rotate(-5deg) scale(.98)}to{opacity:1;transform:none}}
+@media(max-width:720px){.hero{grid-template-columns:1fr;gap:26px}.seal{width:104px;grid-row:1;justify-self:start}footer{align-items:start}}
+@media(prefers-reduced-motion:reduce){.seal{animation:none}}
